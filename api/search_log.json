@@ -1,0 +1,23 @@
+[
+    {
+        "ts": "2026-04-03T14:59:37+02:00",
+        "plate": "QLF5800",
+        "renavam": "01103806413",
+        "ip": "",
+        "ua": ""
+    },
+    {
+        "ts": "2026-04-03T14:59:43+02:00",
+        "plate": "QLF5800",
+        "renavam": "01103806413",
+        "ip": "::1",
+        "ua": "Mozilla\/5.0 (Linux; Android 6.0; Nexus 5 Build\/MRA58N) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/146.0.0.0 Mobile Safari\/537.36"
+    },
+    {
+        "ts": "2026-04-03T15:00:52+02:00",
+        "plate": "NLW2898",
+        "renavam": "00987930575",
+        "ip": "::1",
+        "ua": "Mozilla\/5.0 (Linux; Android 6.0; Nexus 5 Build\/MRA58N) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/146.0.0.0 Mobile Safari\/537.36"
+    }
+]

@@ -1,0 +1,13 @@
+[
+    {
+        "ts": "2026-04-03T14:59:51+02:00",
+        "ip": "::1",
+        "ua": "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Mobile Safari/537.36",
+        "descricao": "PLACA QLF5800 RENAVAM 01103806413 PARCELA 0",
+        "valor": 233.24,
+        "valor_brl": "R$ 233,24",
+        "key": "add3a6d4-8f43-4768-bf12-be12839e7c2f",
+        "renavam": "01103806413",
+        "placa": "QLF5800"
+    }
+]

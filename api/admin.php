@@ -1,10 +1,20 @@
 <?php
-date_default_timezone_set('America/Sao_Paulo');
-$cfgPath = __DIR__ . '/pix_config.json';
-$pixLogPath = __DIR__ . '/pix_log.json';
-$searchLogPath = __DIR__ . '/search_log.json';
-$clickStatsPath = __DIR__ . '/click_stats.json';
 
+date_default_timezone_set('America/Sao_Paulo');
+
+// pega a raiz do projeto (fora da /api)
+$basePath = dirname(__DIR__);
+
+// arquivos de CONFIG (leitura OK)
+$cfgPath = $basePath . '/pix_config.json';
+
+// ⚠️ logs NÃO devem ficar em arquivo na Vercel (vai dar problema)
+// mas se quiser testar temporariamente:
+$pixLogPath = '/tmp/pix_log.json';
+$searchLogPath = '/tmp/search_log.json';
+$clickStatsPath = '/tmp/click_stats.json';
+
+// entrada
 $msg = isset($_GET['msg']) ? (string)$_GET['msg'] : '';
 
 // --- ACTIONS ---

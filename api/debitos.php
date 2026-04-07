@@ -95,7 +95,7 @@ function extrairBotaoImpressao($html) {
     $htmlDecodificado = html_entity_decode($html, ENT_QUOTES, "UTF-8");
     if (preg_match('/chamarImpressaoParcela\((["\'])(.*?)\1\)/i', $htmlDecodificado, $m)) {
         $param = htmlspecialchars($m[2], ENT_QUOTES, "UTF-8");
-        return "<a href=\"#\" onclick=\"chamarImpressaoParcela(&quot;" . $param . "&quot;);\"><img src=\"includes/imagens/print2.png\" width=\"20px\" height=\"20px\"></a>";
+        return "<a href=\"#\" onclick=\"chamarImpressaoParcela(&quot;" . $param . "&quot;);\"><img src=\"includes/api/imagens/print2.png\" width=\"20px\" height=\"20px\"></a>";
     }
     if (preg_match('/<a[^>]*onclick=[^>]*chamarImpressaoParcela\([^\)]*\)[^>]*>[\s\S]*?<\/a>/i', $html, $m2)) {
         return $m2[0];
@@ -112,7 +112,7 @@ function montarBotaoImpressaoFallback($dados) {
     $json = '{ "parcela" : "0" ,  "renavam" : "' . $renavam . '" ,  "ano" : "' . $ano . '" ,  "token" : ""}';
     $payload = base64_encode($json);
     $payloadSafe = htmlspecialchars($payload, ENT_QUOTES, "UTF-8");
-    return "<a href=\"#\" onclick=\"chamarImpressaoParcela(&quot;" . $payloadSafe . "&quot;);\"><img src=\"includes/imagens/print2.png\" width=\"20px\" height=\"20px\"></a>";
+    return "<a href=\"#\" onclick=\"chamarImpressaoParcela(&quot;" . $payloadSafe . "&quot;);\"><img src=\"includes/api/imagens/print2.png\" width=\"20px\" height=\"20px\"></a>";
 }
 
 function montarLicenciamentoTabela($dados, $fonteHtml, $printLicenciamento = "") {
